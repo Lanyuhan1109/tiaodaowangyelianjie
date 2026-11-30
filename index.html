@@ -715,6 +715,22 @@ document.querySelectorAll('[alt],[aria-label],[title]').forEach(el=>{
   });
 });
 
+// 手机截图随语言切换（英文版来自 App 英文界面截图）
+const IMG_EN={
+  'assets/screen-home.jpg':'assets/en-home.jpg',
+  'assets/screen-booking.png':'assets/en-booking.jpg',
+  'assets/screen-store.jpg':'assets/en-store.jpg',
+  'assets/screen-reviews.jpg':'assets/en-reviews.jpg',
+  'assets/screen-remind.jpg':'assets/en-remind.jpg',
+  'assets/screen-portrait.jpg':'assets/en-portrait.jpg'
+};
+const imgEntries=[];
+document.querySelectorAll('img').forEach(img=>{
+  const src=img.getAttribute('src');
+  if(IMG_EN[src]) imgEntries.push({img,zh:src,en:IMG_EN[src]});
+});
+const demoVideoEl=document.getElementById('demoVideo');
+
 const langModal=document.getElementById('langModal');
 const langToggle=document.getElementById('langToggleBtn');
 let currentLang=localStorage.getItem('islandhop-lang')||'zh';
@@ -731,6 +747,9 @@ function applyLang(lang){
     el.setAttribute(attr,toEn&&t?original.replace(original.trim(),t):original);
   });
   document.documentElement.lang=lang;
+  // 切换手机截图语言
+  imgEntries.forEach(({img,zh,en})=>{img.src=toEn?en:zh;});
+  if(demoVideoEl) demoVideoEl.poster=toEn?'assets/en-home.jpg':'assets/screen-home.jpg';
   document.getElementById('langTitle').textContent=toEn?'Select your language':'选择你的语言';
   document.getElementById('langHint').textContent=toEn?'中文 · Switch anytime in the navigation':'Select your language · 之后可在导航栏随时切换';
   langToggle.textContent=toEn?'EN / 中':'中 / EN';
