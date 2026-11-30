@@ -345,6 +345,7 @@ footer .logo-mark{background:rgba(255,255,255,.12);}
       <a href="#store">店铺详情</a>
       <a href="#journal">体验日记</a>
       <a href="#portrait">岛屿画像</a>
+      <a href="#map">跳岛地图</a>
     </div>
     <div class="nav-actions">
       <button class="nav-video" id="openVideoBtn" type="button">▶ 观看演示</button>
@@ -524,6 +525,25 @@ footer .logo-mark{background:rgba(255,255,255,.12);}
   </div>
 </section>
 
+<!-- 跳岛地图 -->
+<section class="show" id="map">
+  <div class="container show-row rev">
+    <div class="show-text reveal">
+      <span class="tag">ISLAND MAP · 跳岛地图</span>
+      <h3>每尝试一个职业，就点亮一块岛屿碎片</h3>
+      <p>在跳岛地图上，你试过的每一个职业都会变成一座独一无二的岛屿，慢慢拼出属于你的职业群岛。</p>
+      <ul class="show-list">
+        <li>摄影师、咖啡师、化妆师、宠物美容……每座岛都是一次真实尝试</li>
+        <li>试过的职业越多，你的群岛越完整</li>
+        <li>一眼看清自己走过的探索路径</li>
+      </ul>
+    </div>
+    <div class="shot-frame reveal">
+      <img src="assets/screen-map.jpg" alt="跳岛地图：职业群岛展示">
+    </div>
+  </div>
+</section>
+
 <!-- 特色 -->
 <section class="features">
   <div class="blob b1"></div>
@@ -574,6 +594,7 @@ footer .logo-mark{background:rgba(255,255,255,.12);}
         <a href="#store">店铺详情</a>
         <a href="#journal">体验日记</a>
         <a href="#portrait">岛屿画像</a>
+        <a href="#map">跳岛地图</a>
       </div>
     </div>
     <div class="copyright">© 2026 Island Hop 跳岛 · 每一座岛，都是一次新的可能</div>
@@ -682,6 +703,14 @@ const EN={
   "体验日记 · 契合度":"Journal · Fit score", "结构化记录感受，分数只帮你和职业配对，不打分你的能力。":"Structured reflection — scores match you to careers, not grade your ability.",
   "职业画像收集":"Collect character portraits", "每登一座岛解锁一张职业人物画像，你的探索轨迹看得见。":"Each island unlocks a character portrait — your exploration trail becomes visible.",
   "贴心提醒":"Thoughtful reminders", "到店提醒、待完成反馈，预约之后的事，跳岛都替你记着。":"Arrival alerts and pending feedback — Island Hop keeps track after you book.",
+  // 地图
+  "跳岛地图":"Island Map", "ISLAND MAP · 跳岛地图":"ISLAND MAP",
+  "每尝试一个职业，就点亮一块岛屿碎片":"Try a role, light up an island piece",
+  "在跳岛地图上，你试过的每一个职业都会变成一座独一无二的岛屿，慢慢拼出属于你的职业群岛。":"On the Island Map, every role you try becomes a unique island — slowly piecing together your own career archipelago.",
+  "摄影师、咖啡师、化妆师、宠物美容……每座岛都是一次真实尝试":"Photographer, barista, makeup artist, pet groomer — every island is a real attempt",
+  "试过的职业越多，你的群岛越完整":"The more roles you try, the more complete your archipelago",
+  "一眼看清自己走过的探索路径":"See your whole exploration path at a glance",
+  "跳岛地图：职业群岛展示":"Island Map: your career archipelago",
   // CTA & 页脚
   "与其想几个月，不如先跳一座岛。":"Instead of thinking for months, just hop an island first.",
   "打开跳岛，选一座今天就想去的岛。你的第一份职业画像，正在等你解锁。":"Open Island Hop, pick an island you want to visit today. Your first character portrait is waiting to be unlocked.",
@@ -722,7 +751,8 @@ const IMG_EN={
   'assets/screen-store.jpg':'assets/en-store.jpg',
   'assets/screen-reviews.jpg':'assets/en-reviews.jpg',
   'assets/screen-remind.jpg':'assets/en-remind.jpg',
-  'assets/screen-portrait.jpg':'assets/en-portrait.jpg'
+  'assets/screen-portrait.jpg':'assets/en-portrait.jpg',
+  'assets/screen-map.jpg':'assets/en-map.jpg'
 };
 const imgEntries=[];
 document.querySelectorAll('img').forEach(img=>{
